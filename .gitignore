@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+myenv/
+
+# Streamlit / IDEs
+.streamlit/
+.idea/
+.vscode/
+
+# Local data and logs
+rehab_sessions.csv
+*.log
+.env
